@@ -71,3 +71,9 @@
 .slidev-layout blockquote { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; margin: 0 0 16px; }
 .slidev-layout blockquote p { margin: 0; }
 .dense { --slidev-code-font-size: 15px; }
+
+/* Shared look of the simplified tool illustrations (components/Mock*.vue) */
+.mock { background: var(--card); border: 1.5px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 16px; line-height: 1.35; }
+.mock-head { background: var(--tint); padding: 10px 16px; font-weight: 680; }
+.mock-body { padding: 16px; }
+.mock-mono { font-family: var(--mono); font-size: 14px; }

@@ -159,7 +159,7 @@ Un editor de código con un agente integrado.
 Empieza en Plan. Pasa a Agent cuando el plan te convenza.
 
 </div>
-<Shot file="cursor-modos.png" alt="Selector de modos en Cursor" />
+<MockCursor />
 </div>
 
 <!--
@@ -757,7 +757,7 @@ Un bot que comenta el PR en minutos.
 - Si no aplica, responde por qué
 
 </div>
-<Shot file="coderabbit-comentario.png" alt="Comentario de CodeRabbit en un PR" />
+<MockReview />
 </div>
 
 <!--
@@ -825,13 +825,14 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm test
+      - run: npm run build
 ```
 
 </div>
-<Shot file="pr-checks.png" alt="Checks de un PR en GitHub" />
+<MockChecks />
 </div>
 
-En GitHub, marca estos checks como **obligatorios** para `main`.
+En GitHub, marca este check como **obligatorio** para `main`.
 
 <!--
 Va en .github/workflows/ci.yml. El ejemplo es para Node; adaptarlo al stack del equipo.
@@ -852,7 +853,7 @@ Va en .github/workflows/ci.yml. El ejemplo es para Node; adaptarlo al stack del 
 Primero domina **un** agente.
 
 </div>
-<Shot file="herdr.png" alt="Herdr con varios agentes" />
+<MockHerdr />
 </div>
 
 <!--
