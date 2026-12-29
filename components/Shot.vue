@@ -18,5 +18,5 @@ const src = import.meta.env.BASE_URL + props.file
 
 <style scoped>
 .shot { width: 100%; height: 320px; border-radius: 8px; object-fit: contain; }
-.empty { border: 2px dashed #9aa6bd; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 20px; font-size: 18px; color: var(--muted); }
+.empty { border: 2px dashed #a9bbbd; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 20px; font-size: 18px; color: var(--muted); }
 </style>

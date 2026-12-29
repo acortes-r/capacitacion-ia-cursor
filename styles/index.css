@@ -2,15 +2,17 @@
 @import '@fontsource-variable/jetbrains-mono';
 
 :root {
-  --ink: #15203b;
-  --muted: #55607a;
-  --paper: #f5f7fa;
+  --ink: #2f3e46;
+  --muted: #5b6b72;
+  --paper: #f7f9f8;
   --card: #ffffff;
-  --line: #d3dae6;
-  --blue: #2449d8;
-  --allow: #14734a;
-  --ask: #8f5600;
-  --deny: #b3261e;
+  --line: #d5dfde;
+  --accent: #356877;
+  --tint: #e4eef0;
+  --soft: #dce8ea;
+  --allow: #3a7055;
+  --ask: #8a6420;
+  --deny: #a14d47;
   --sans: 'Instrument Sans Variable', system-ui, sans-serif;
   --mono: 'JetBrains Mono Variable', ui-monospace, monospace;
   --slidev-code-font-size: 17px;
@@ -41,13 +43,13 @@
 .slidev-layout ul { list-style: disc; }
 .slidev-layout ol { list-style: decimal; }
 .slidev-layout li { margin: 9px 0; padding-left: 4px; }
-.slidev-layout li::marker { color: var(--blue); }
+.slidev-layout li::marker { color: var(--accent); }
 .slidev-layout strong { font-weight: 680; }
 .slidev-layout :not(pre) > code {
   font-family: var(--mono);
   font-size: 0.86em;
-  color: var(--blue);
-  background: #e6ebfb;
+  color: var(--accent);
+  background: var(--tint);
   padding: 2px 7px;
   border-radius: 5px;
 }

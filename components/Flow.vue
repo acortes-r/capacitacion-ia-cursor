@@ -30,10 +30,10 @@ defineProps<{
 .row { display: flex; align-items: stretch; gap: 8px; }
 .arrow { width: 22px; flex: none; align-self: center; color: var(--muted); }
 .step { flex: 1 1 0; min-width: 0; background: var(--card); border: 1.5px solid var(--line); border-radius: 8px; padding: 18px 12px; }
-.step.active { border-color: var(--blue); background: #e6ebfb; }
+.step.active { border-color: var(--accent); background: var(--tint); }
 .title { font-weight: 680; font-size: 19px; line-height: 1.2; }
 .text { font-size: 18px; line-height: 1.3; color: var(--muted); margin-top: 7px; }
-.cmd { font-family: var(--mono); font-size: 13px; color: var(--blue); margin-top: 10px; white-space: nowrap; }
+.cmd { font-family: var(--mono); font-size: 13px; color: var(--accent); margin-top: 10px; white-space: nowrap; }
 .loop { position: relative; height: 34px; margin: 0 9% 0; border: 2px solid var(--muted); border-top: 0; border-radius: 0 0 10px 10px; }
 .loop::before { content: ''; position: absolute; left: -7px; top: 0; border: 6px solid transparent; border-top: 0; border-bottom: 9px solid var(--muted); }
 .loop span { position: absolute; bottom: -13px; left: 50%; transform: translateX(-50%); background: var(--paper); padding: 0 12px; font-size: 16px; color: var(--muted); white-space: nowrap; }
