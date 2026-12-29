@@ -13,15 +13,18 @@ transition: none
 De programar a mano a trabajar con un agente
 
 <!--
-Bienvenida. Son dos sesiones de 90 minutos.
+Bienvenida.
 Idea central: el agente escribe código rápido, pero el equipo sigue decidiendo qué se hace y si está bien hecho.
 -->
 
 ---
-layout: session
+layout: agenda
 ---
 
-# Sesión 1: Preparar el terreno
+# Lo que vamos a ver
+
+<div class="cols">
+<div>
 
 1. Por qué cambiar
 2. Cursor
@@ -30,9 +33,22 @@ layout: session
 5. MCP
 6. Skills
 
+</div>
+<div>
+
+7. OpenSpec
+8. TDD con agentes
+9. GitHub, PRs y reviewers
+10. CI/CD
+11. Varios agentes con Herdr
+12. Primeros pasos
+
+</div>
+</div>
+
 <!--
-Tiempos sugeridos: 10, 15, 30, 15, 10 y 10 minutos.
-Hoy preparamos el proyecto. En la segunda sesión recorremos el flujo completo.
+Del 1 al 6 preparamos el proyecto. Del 7 al 12 recorremos el flujo completo.
+Son unas 3 horas en total. Un buen punto para una pausa es después de Skills.
 -->
 
 ---
@@ -124,7 +140,7 @@ El agente sabe qué hacer y cuándo parar.
 
 <!--
 Un buen pedido dice tres cosas: qué quiero, qué límites hay y cómo sé que quedó listo.
-OpenSpec, que vemos en la sesión 2, ordena justamente esto.
+OpenSpec, que vemos más adelante, ordena justamente esto.
 -->
 
 ---
@@ -517,25 +533,7 @@ Leer las skills de terceros antes de instalarlas: pueden incluir scripts.
 | **Permiso** | ¿Qué puedo hacer? | “Pregunta antes de un push” |
 
 <!--
-Este es el resumen de la sesión 1. Buen momento para preguntas.
--->
-
----
-layout: session
----
-
-# Sesión 2: El flujo completo
-
-7. OpenSpec
-8. TDD con agentes
-9. GitHub, PRs y reviewers
-10. CI/CD
-11. Varios agentes con Herdr
-12. Primeros pasos
-
-<!--
-Tiempos sugeridos: 35, 15, 20, 10, 5 y 5 minutos.
-Repaso rápido: ya tenemos contexto, reglas, permisos, MCP y skills.
+Resumen de lo visto hasta aquí. Buen momento para preguntas y una pausa.
 -->
 
 ---

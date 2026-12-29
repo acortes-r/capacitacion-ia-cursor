@@ -1,5 +1,5 @@
 <template>
-  <div v-if="!['cover', 'session'].includes($nav.currentLayout)" class="page-no">{{ $nav.currentPage }}</div>
+  <div v-if="!['cover', 'agenda'].includes($nav.currentLayout)" class="page-no">{{ $nav.currentPage }}</div>
 </template>
 
 <style scoped>
