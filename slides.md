@@ -13,8 +13,11 @@ transition: none
 De programar a mano a trabajar con un agente
 
 <!--
-Bienvenida.
-Idea central: el agente escribe código rápido, pero el equipo sigue decidiendo qué se hace y si está bien hecho.
+**2 min**
+
+**Di:** Hoy vemos cómo pasar de escribir todo a mano a trabajar con un agente. El agente escribe rápido, pero ustedes siguen decidiendo qué se hace y si está bien.
+
+**Pregunta al grupo:** ¿quién ya usó IA para programar? ¿Cómo le fue?
 -->
 
 ---
@@ -47,8 +50,13 @@ layout: agenda
 </div>
 
 <!--
-Del 1 al 6 preparamos el proyecto. Del 7 al 12 recorremos el flujo completo.
-Son unas 3 horas en total. Un buen punto para una pausa es después de Skills.
+**2 min**
+
+**Di:** Primero preparamos el proyecto, temas 1 al 6. Después recorremos el flujo completo, del 7 al 12.
+
+**Detalle:** son unos 125 minutos sin contar preguntas. Haz la pausa después de "Regla, skill o MCP".
+
+**Sigue:** veamos primero qué cambia en el día a día.
 -->
 
 ---
@@ -79,8 +87,13 @@ Escribes menos código. Piensas y revisas más.
 </div>
 
 <!--
-Saber programar sigue siendo necesario: sin eso no se puede revisar lo que entrega el agente.
-Preguntar al grupo: ¿qué parte de su semana es más repetitiva?
+**3 min**
+
+**Di:** Antes, la mayor parte del tiempo se iba en escribir. Ahora se va en definir bien y en revisar.
+
+**Detalle:** saber programar sigue siendo necesario. Sin eso no puedes revisar lo que entrega el agente.
+
+**Pregunta al grupo:** ¿qué parte de su semana es más repetitiva?
 -->
 
 ---
@@ -109,8 +122,13 @@ Preguntar al grupo: ¿qué parte de su semana es más repetitiva?
 </div>
 
 <!--
-"Inventa con seguridad": puede usar una función que no existe y sonar convencido.
-Por eso más adelante hablamos de tests, revisión y CI.
+**3 min**
+
+**Di:** Es como alguien muy rápido que acaba de entrar al equipo. Sabe mucho de código y nada de su negocio.
+
+**Ejemplo:** puede usar una función que no existe y sonar totalmente convencido.
+
+**Sigue:** mucho de esto mejora según cómo le pides las cosas.
 -->
 
 ---
@@ -139,8 +157,13 @@ El agente sabe qué hacer y cuándo parar.
 </div>
 
 <!--
-Un buen pedido dice tres cosas: qué quiero, qué límites hay y cómo sé que quedó listo.
-OpenSpec, que vemos más adelante, ordena justamente esto.
+**3 min**
+
+**Di:** Los dos pedidos buscan lo mismo. Con el primero, el agente rellena los huecos por su cuenta.
+
+**Detalle:** un buen pedido dice qué quiero, qué límites hay y cómo sé que quedó listo.
+
+**Sigue:** ahora veamos la herramienta donde vamos a pedirlo.
 -->
 
 ---
@@ -163,8 +186,13 @@ Empieza en Plan. Pasa a Agent cuando el plan te convenza.
 </div>
 
 <!--
-Ask sirve para conocer un repo. Plan para cualquier cambio que no sea trivial. Agent para ejecutar.
-Mostrar en vivo dónde se cambia de modo.
+**4 min**
+
+**Di:** Es un editor como los que ya conocen, con un agente adentro. Lo importante es elegir el modo.
+
+**Detalle:** Ask para conocer un repo, Plan para casi cualquier cambio, Agent para ejecutar.
+
+**En vivo:** abre Cursor y muestra dónde se cambia de modo. El dibujo es una versión simplificada.
 -->
 
 ---
@@ -180,9 +208,11 @@ El mismo tipo de agente, sin abrir el editor.
 | Empezar a aprender | Automatizar con scripts |
 
 <!--
-ANTES DE PRESENTAR: confirmar el comando de instalación y el nombre del CLI.
-Los docs de Cursor (cursor.com/docs/cli) redirigen hoy a docs.grok.com, donde el comando es `grok`.
-Recomendación para el equipo: empezar con la app.
+**2 min**
+
+**Di:** También se puede usar desde la terminal. Si van empezando, usen la app: es más fácil ver los cambios.
+
+**Antes de presentar:** confirma el comando de instalación del CLI. Los docs de Cursor redirigen hoy a docs.grok.com, donde el comando es `grok`.
 -->
 
 ---
@@ -196,8 +226,13 @@ Recomendación para el equipo: empezar con la app.
 **Una tarea, una conversación.** Al terminar, abre otra.
 
 <!--
-Las conversaciones muy largas mezclan temas y el agente pierde precisión.
-Los precios y modelos cambian seguido: revisar el plan contratado, no memorizar cifras.
+**3 min**
+
+**Di:** El contexto es la memoria de trabajo de la conversación. Si mezclas tres temas, el agente se confunde.
+
+**Consejo:** al cambiar de tarea, abre una conversación nueva.
+
+**Si preguntan por precios:** cambian seguido, así que hay que revisar el plan contratado.
 -->
 
 ---
@@ -217,8 +252,13 @@ Darle al agente lo que necesita saber antes de empezar.
 Los pasos son los mismos para un proyecto nuevo y uno existente. Cambia el punto de partida.
 
 <!--
-Sin esta preparación, cada persona le explica lo mismo al agente todos los días.
-Todo esto se guarda en Git, así que el equipo entero lo comparte.
+**3 min**
+
+**Di:** Sin preparación, cada persona le explica lo mismo al agente todos los días. Aquí lo dejamos escrito una vez.
+
+**Detalle:** todo se guarda en Git, así que lo comparte el equipo entero.
+
+**Sigue:** veamos primero el caso de un proyecto nuevo.
 -->
 
 ---
@@ -234,8 +274,13 @@ Tú decides las reglas desde el inicio.
 5. Haz un feature mínimo de punta a punta
 
 <!--
-El primer feature funciona como ejemplo: el agente copiará su estilo en los siguientes.
-Por eso vale la pena revisarlo con más cuidado.
+**3 min**
+
+**Di:** Es el caso más fácil, porque no hay historia que respetar.
+
+**Detalle:** el primer feature sirve de ejemplo. El agente copiará su estilo, así que revísenlo con más cuidado.
+
+**Sigue:** lo más común, en cambio, es llegar a un proyecto que ya existe.
 -->
 
 ---
@@ -253,9 +298,15 @@ Primero entiende. Después cambia.
 **No documentes todo.** Las specs crecen con cada cambio.
 
 <!--
-Paso 1, en modo Ask: "Explica la arquitectura, cómo se corre y cómo se prueba. Cita los archivos".
-Paso 3: el agente puede tomar código viejo como si fuera la convención. Alguien del equipo debe corregirlo.
-Paso 4: si no hay tests, cubrir solo la parte que se va a tocar.
+**4 min**
+
+**Di:** Aquí el orden importa: primero entender, después cambiar.
+
+**Ejemplo para el paso 1, en modo Ask:** "Explica la arquitectura, cómo se corre y cómo se prueba. Cita los archivos".
+
+**Cuidado en el paso 3:** el agente puede tomar código viejo como si fuera la convención. Alguien del equipo debe corregirlo.
+
+**Si preguntan qué hacer sin tests:** cubrir solo la parte que se va a tocar.
 -->
 
 ---
@@ -290,9 +341,13 @@ mi-proyecto/
 </div>
 
 <!--
-`openspec init --tools cursor` crea config.yaml y los comandos y skills de Cursor.
-Las carpetas specs y changes se van llenando con el uso.
-Reiniciar Cursor después de correrlo para que aparezcan los comandos.
+**3 min**
+
+**Di:** Fíjense en dos carpetas. `specs` dice cómo funciona hoy el sistema. `changes` dice qué estamos por cambiar.
+
+**Detalle:** `openspec init` crea la configuración, los comandos y las skills. Las otras carpetas se llenan con el uso. `AGENTS.md` lo escriben ustedes.
+
+**Consejo:** reinicien Cursor después de correrlo para que aparezcan los comandos.
 -->
 
 ---
@@ -319,8 +374,13 @@ El manual de bienvenida para el agente.
 Corto y concreto. Si el agente repite un error, agrega una línea.
 
 <!--
-"Agenda" es un proyecto ficticio.
-Evitar frases como "escribe buen código": no le dicen nada al agente.
+**3 min**
+
+**Di:** Imaginen que alguien entra hoy al equipo. ¿Qué le dirían en los primeros diez minutos? Eso va aquí.
+
+**Evita:** frases como "escribe buen código". No le dicen nada concreto al agente.
+
+**Detalle:** "Agenda" es un proyecto ficticio.
 -->
 
 ---
@@ -343,8 +403,15 @@ alwaysApply: false
 `AGENTS.md` es general. Una regla puede aplicar **solo a ciertos archivos**.
 
 <!--
-Se guardan en .cursor/rules con extensión .mdc. Un archivo .md normal en esa carpeta se ignora.
-alwaysApply: true la carga siempre. Usarlo poco: ocupa contexto en cada conversación.
+**3 min**
+
+**Di:** `AGENTS.md` es para todo el proyecto. Una regla puede aplicar solo a una parte, como la API.
+
+**Detalle:** van en `.cursor/rules` con extensión `.mdc`. Un `.md` normal en esa carpeta se ignora.
+
+**Consejo:** usen poco `alwaysApply: true`, porque ocupa contexto en cada conversación.
+
+**Sigue:** pero una regla se puede olvidar. Para lo peligroso hace falta un límite.
 -->
 
 ---
@@ -362,8 +429,13 @@ Una regla es una instrucción. Un permiso es un límite real.
 ¿Se deshace fácil? **Allow.** ¿Lo ven otros? **Ask.** ¿Puede borrar trabajo? **Deny.**
 
 <!--
-Un commit es local y se puede deshacer. Un push ya lo ve el equipo. Un force push puede borrar trabajo ajeno.
-El agente puede olvidar una regla escrita; por eso lo peligroso va en permisos.
+**4 min**
+
+**Di:** La pregunta clave es qué tan fácil se deshace. Un commit es local. Un push ya lo ve el equipo. Un force push puede borrar trabajo de otra persona.
+
+**Pregunta al grupo:** ¿en qué nivel pondrían borrar una rama?
+
+**Sigue:** veamos cómo se configura.
 -->
 
 ---
@@ -390,10 +462,13 @@ Un hook revisa el comando antes de que corra.
 Va en `.cursor/hooks.json` y se comparte por Git.
 
 <!--
-failClosed: si el script falla, el comando se bloquea.
-Los commits y tests no pasan por el hook: se agregan a la lista de permitidos de Cursor.
-El CLI además tiene listas allow y deny en .cursor/cli.json, sin lista ask.
-Probarlo en la versión de Cursor del equipo antes de confiar en él.
+**3 min**
+
+**Di:** Un hook es un script que revisa el comando antes de que corra. No hace falta memorizar esto, solo saber que existe.
+
+**Detalle:** con `failClosed`, si el script falla, el comando se bloquea. Los commits y tests van en la lista de permitidos de Cursor.
+
+**Antes de presentar:** prueba el hook en la versión de Cursor que usará el equipo.
 -->
 
 ---
@@ -415,9 +490,13 @@ esac
 Es una ayuda, no una garantía. **Protege también `main` en GitHub.**
 
 <!--
-Un filtro de texto no cubre todas las formas de escribir un comando. La protección de ramas en GitHub es la segunda barrera.
-Necesita jq instalado y permiso de ejecución: chmod +x .cursor/hooks/git-guard.sh
-La lectura de .env se controla aparte, con el hook beforeReadFile.
+**3 min**
+
+**Di:** Si ve force push, rebase o reset, lo bloquea. Con un push normal o un PR, pregunta.
+
+**Detalle:** un filtro de texto no cubre todas las formas de escribir un comando. Por eso también protegemos `main` en GitHub.
+
+**Para que funcione:** instalar `jq` y dar permiso con `chmod +x`. Leer `.env` se controla con otro hook, `beforeReadFile`.
 -->
 
 ---
@@ -431,9 +510,13 @@ La lectura de .env se controla aparte, con el hook beforeReadFile.
 Para probar, usa **datos inventados**.
 
 <!--
-Lo que entra al chat se envía a un servicio externo.
-Revisar el modo de privacidad de Cursor y la política de la empresa.
-Si un token se filtra: revocarlo primero, investigar después.
+**3 min**
+
+**Di:** Lo que entra al chat se envía a un servicio externo. Trátenlo como si lo mandaran por correo fuera de la empresa.
+
+**Si preguntan qué hacer si se filtra un token:** primero se revoca, después se investiga.
+
+**Consejo:** revisen juntos el modo de privacidad de Cursor y la política de la empresa.
 -->
 
 ---
@@ -453,8 +536,11 @@ Conecta al agente con tus herramientas.
 - Revisa un diseño
 
 <!--
-MCP significa Model Context Protocol. Es un estándar abierto: el mismo servidor sirve para distintos agentes.
-Analogía: un conector común entre el agente y las herramientas.
+**3 min**
+
+**Di:** Es un conector común entre el agente y las herramientas que ya usan. En vez de copiar y pegar un ticket, el agente lo lee.
+
+**Detalle:** MCP significa Model Context Protocol. Es un estándar abierto, así que un mismo servidor sirve para distintos agentes.
 -->
 
 ---
@@ -475,8 +561,11 @@ Analogía: un conector común entre el agente y las herramientas.
 - Solo para ti: `~/.cursor/mcp.json`
 
 <!--
-Linear es solo un ejemplo; cambiarlo por la herramienta que use el equipo.
-Al conectarlo, pide iniciar sesión en el navegador.
+**2 min**
+
+**Di:** Son unas pocas líneas. Si va en el proyecto, lo comparte el equipo. Si va en tu carpeta personal, solo lo tienes tú.
+
+**Detalle:** Linear es un ejemplo. Al conectarlo, pide iniciar sesión en el navegador.
 -->
 
 ---
@@ -491,8 +580,13 @@ Al conectarlo, pide iniciar sesión en el navegador.
 ¿Ya existe un buen CLI? Úsalo. Para GitHub, `gh` suele bastar.
 
 <!--
-Un ticket o una página externa puede traer instrucciones maliciosas para el agente (prompt injection).
-Por eso conviene pedir confirmación para cualquier acción que escriba.
+**3 min**
+
+**Di:** Cada conexión le da más alcance al agente, y también más formas de equivocarse.
+
+**Ejemplo:** un ticket o una página pueden traer instrucciones escondidas para el agente. Se llama prompt injection.
+
+**Consejo:** pidan confirmación para todo lo que escriba en otro sistema.
 -->
 
 ---
@@ -516,9 +610,13 @@ description: Úsala al agregar un endpoint nuevo a la API
 Va en `.cursor/skills/crear-endpoint/SKILL.md`.
 
 <!--
-La descripción es lo más importante: con ella el agente decide cuándo usar la skill.
-Buena señal para crear una: ya explicaste el mismo proceso tres veces.
-Leer las skills de terceros antes de instalarlas: pueden incluir scripts.
+**3 min**
+
+**Di:** Es una receta. Si ya explicaste el mismo proceso tres veces, conviértelo en skill.
+
+**Detalle:** la descripción es lo más importante, porque con ella el agente decide cuándo usarla.
+
+**Cuidado:** lean las skills de terceros antes de instalarlas, porque pueden incluir scripts.
 -->
 
 ---
@@ -533,7 +631,13 @@ Leer las skills de terceros antes de instalarlas: pueden incluir scripts.
 | **Permiso** | ¿Qué puedo hacer? | “Pregunta antes de un push” |
 
 <!--
-Resumen de lo visto hasta aquí. Buen momento para preguntas y una pausa.
+**3 min**
+
+**Di:** Este es el resumen de lo visto hasta aquí. Si se confunden, regresen a la pregunta de la segunda columna.
+
+**Pregunta al grupo:** "Usamos commits pequeños", ¿es regla, skill o MCP? Respuesta: regla.
+
+**Pausa:** buen momento para preguntas y 10 minutos de descanso.
 -->
 
 ---
@@ -549,7 +653,13 @@ Corregir un plan toma minutos. Corregir código equivocado toma horas.
 ]" loop="Si algo no cumple, se corrige" />
 
 <!--
-Esta es la idea más importante de la capacitación. Las herramientas pueden cambiar; el orden no.
+**3 min**
+
+**Di:** Si solo se llevan una idea de hoy, que sea esta. Las herramientas van a cambiar; el orden no.
+
+**Detalle:** el agente programa tan rápido que un malentendido se vuelve mucho código equivocado en minutos.
+
+**Sigue:** OpenSpec nos ayuda a seguir ese orden.
 -->
 
 ---
@@ -569,8 +679,13 @@ El acuerdo queda escrito en el repo, no perdido en un chat.
 Tú apruebas entre un paso y otro.
 
 <!--
-Explore es opcional: sirve cuando la idea todavía no está clara.
-Verify no viene en el perfil inicial. Activarlo con `openspec config profile` y luego `openspec update` en el proyecto.
+**4 min**
+
+**Di:** Son cinco pasos, y ustedes aprueban entre uno y otro. Explore es opcional: sirve cuando la idea aún no está clara.
+
+**Detalle:** Verify no viene activado. Se activa con `openspec config profile` y luego `openspec update` en el proyecto.
+
+**Sigue:** veamos el paso más importante, Propose.
 -->
 
 ---
@@ -591,7 +706,13 @@ Verify no viene en el perfil inicial. Activarlo con `openspec config profile` y 
 **El equipo lo revisa antes de programar.**
 
 <!--
-Qué buscar al revisar: casos que faltan, alcance de más y supuestos falsos.
+**4 min**
+
+**Di:** Con una frase, el agente prepara cuatro documentos. Todavía no hay código, y ese es el punto.
+
+**Al revisar, busquen:** casos que faltan, cosas que nadie pidió y supuestos falsos.
+
+**Ejemplo:** ¿qué pasa si la persona olvida su contraseña mientras la cuenta está bloqueada?
 -->
 
 ---
@@ -610,8 +731,11 @@ The system SHALL lock the account after 5 failed attempts.
 Cada escenario puede convertirse en un test.
 
 <!--
-Las palabras Requirement, SHALL, Scenario, WHEN y THEN son parte del formato de OpenSpec. El resto puede ir en español.
-También la puede revisar alguien de producto, porque no es código.
+**3 min**
+
+**Di:** Lean el escenario en voz alta: cuando pasa esto, entonces pasa aquello. No es código, así que también lo puede revisar alguien de producto.
+
+**Detalle:** Requirement, SHALL, Scenario, WHEN y THEN son parte del formato. El resto puede ir en español.
 -->
 
 ---
@@ -625,8 +749,13 @@ También la puede revisar alguien de producto, porque no es código.
 Verify no reemplaza tu revisión. **Prueba el cambio tú también.**
 
 <!--
-Si durante Apply aparece algo nuevo, primero se actualiza el plan y después el código.
-Archive es lo que hace que la documentación crezca sola con cada cambio.
+**3 min**
+
+**Di:** Apply hace el trabajo, Verify lo compara y Archive lo guarda como la nueva verdad del sistema.
+
+**Detalle:** si durante Apply aparece algo nuevo, primero se corrige el plan y después el código.
+
+**Consejo:** Archive hace que la documentación crezca sola con cada cambio.
 -->
 
 ---
@@ -641,7 +770,11 @@ Archive es lo que hace que la documentación crezca sola con cada cambio.
 | Algo que toca varias partes | **OpenSpec** |
 
 <!--
-Usarlo para todo cansa al equipo y hace que lo abandonen.
+**2 min**
+
+**Di:** No. Si lo usan para corregir una coma, lo van a abandonar en una semana.
+
+**Regla práctica:** si el cambio se explica en una frase y nadie puede entenderlo mal, háganlo directo.
 -->
 
 ---
@@ -660,8 +793,13 @@ Compound Engineering sigue la misma idea con otros nombres.
 Nosotros usaremos **OpenSpec**.
 
 <!--
-Solo mención, dos minutos. No conviene aprender dos flujos a la vez.
-La idea que vale la pena copiar es Compound: si algo costó resolver, dejarlo escrito para la próxima.
+**2 min**
+
+**Di:** Es solo para que lo reconozcan si lo ven. La idea es la misma: aclarar, planear, hacer y aprender.
+
+**Detalle:** vale la pena copiar Compound. Si algo costó resolver, déjenlo escrito para la próxima.
+
+**Evita:** entrar en detalles. No conviene aprender dos flujos a la vez.
 -->
 
 ---
@@ -679,9 +817,13 @@ El test le dice al agente qué significa “terminado”.
 Sin tests, el agente solo puede **suponer** que funciona.
 
 <!--
-TDD: Test-Driven Development.
-Es importante ver el test fallar primero. Si pasa desde el inicio, no está probando lo nuevo.
-Con agentes cuesta menos que antes, porque el agente escribe buena parte de los tests.
+**4 min**
+
+**Di:** El test es la definición de "terminado". Sin él, el agente dice que funciona porque cree que funciona.
+
+**Detalle:** hay que ver el test fallar primero. Si pasa desde el inicio, no está probando lo nuevo.
+
+**Si dicen que TDD es lento:** el agente escribe buena parte de los tests, así que cuesta menos que antes.
 -->
 
 ---
@@ -700,7 +842,11 @@ El test falla y el agente cambia el test.
 - Agrega la regla: “No cambies un test para que pase”
 
 <!--
-A veces el cambio al test es correcto porque cambió el requisito. Lo importante es que sea una decisión de una persona.
+**3 min**
+
+**Di:** Miren el cambio. El test decía que la cuenta se bloquea, y ahora dice que no. Todo sale en verde y el bug sigue ahí.
+
+**Detalle:** a veces sí hay que cambiar el test, porque cambió el requisito. Esa decisión la toma una persona.
 -->
 
 ---
@@ -718,8 +864,11 @@ A veces el cambio al test es correcto porque cambió el requisito. Lo importante
 **PRs pequeños.** Si no se puede revisar con calma, se divide.
 
 <!--
-El agente produce código muy rápido. El cuello de botella pasa a ser la revisión, así que el tamaño importa más que antes.
-Commit atómico: un solo cambio lógico, fácil de entender y de revertir.
+**3 min**
+
+**Di:** El agente produce mucho código, y ahora lo que tarda es revisar. Por eso el tamaño del PR importa más que antes.
+
+**Detalle:** un commit atómico tiene un solo cambio lógico, fácil de entender y de revertir.
 -->
 
 ---
@@ -738,8 +887,13 @@ gh pr view --comments # leer comentarios
 También puedes pedirlo: “Revisa por qué falló el CI de este PR”.
 
 <!--
-Instalación en Mac: brew install gh. Luego: gh auth login.
-El agente usa tu sesión, así que actúa con tus permisos y a tu nombre.
+**3 min**
+
+**Di:** `gh` es GitHub en la terminal. Lo útil es que el agente también lo puede usar.
+
+**Para instalarlo en Mac:** `brew install gh` y luego `gh auth login`.
+
+**Cuidado:** el agente usa tu sesión, así que actúa con tus permisos y a tu nombre.
 -->
 
 ---
@@ -761,7 +915,11 @@ Un bot que comenta el PR en minutos.
 </div>
 
 <!--
-No pedirle al agente "aplica todos los comentarios". Pedirle que juzgue cada uno y explique.
+**3 min**
+
+**Di:** Encuentra descuidos antes de que otra persona gaste tiempo en ellos. Pero opina, no manda.
+
+**Evita:** pedirle al agente "aplica todos los comentarios". Pídele que juzgue cada uno y explique por qué.
 -->
 
 ---
@@ -777,8 +935,11 @@ No pedirle al agente "aplica todos los comentarios". Pedirle que juzgue cada uno
 Si abres el PR, **respondes por ese código**, lo haya escrito quien lo haya escrito.
 
 <!--
-"Lo hizo la IA" no es una explicación válida en una revisión.
-Regla práctica: no abrir un PR que no puedas explicar.
+**3 min**
+
+**Di:** "Lo hizo la IA" no es una respuesta en una revisión. Si no puedes explicar el cambio, todavía no abras el PR.
+
+**Detalle:** el CI y el bot no saben si el cambio tiene sentido para el negocio. Eso lo sabe una persona.
 -->
 
 ---
@@ -799,9 +960,13 @@ Revisiones y entregas automáticas.
 - **CD** lo entrega
 
 <!--
-CI: Continuous Integration. CD: Continuous Delivery o Deployment.
-Con más código por día, las revisiones manuales no alcanzan.
-Rollback: volver a la versión anterior. Hay que saber hacerlo antes de necesitarlo.
+**3 min**
+
+**Di:** CI revisa cada cambio en automático. CD lo lleva a producción.
+
+**Detalle:** rollback es volver a la versión anterior. Hay que saber hacerlo antes de necesitarlo.
+
+**Pregunta al grupo:** ¿cuánto tardarían hoy en regresar a la versión anterior?
 -->
 
 ---
@@ -835,7 +1000,13 @@ jobs:
 En GitHub, marca este check como **obligatorio** para `main`.
 
 <!--
-Va en .github/workflows/ci.yml. El ejemplo es para Node; adaptarlo al stack del equipo.
+**3 min**
+
+**Di:** Con esto basta para empezar: lint, tests y build en cada PR. En el dibujo falló un test, así que el build ya no corrió.
+
+**Detalle:** va en `.github/workflows/ci.yml`. El ejemplo es para Node, hay que adaptarlo a su stack.
+
+**Importante:** si el check no es obligatorio en GitHub, el merge no se bloquea.
 -->
 
 ---
@@ -857,10 +1028,13 @@ Primero domina **un** agente.
 </div>
 
 <!--
-Demo corta.
-La app y la versión de terminal son programas separados y no comparten agentes.
-Worktree: otra carpeta del mismo repo con su propia rama. Se crea con git worktree add.
-La versión de terminal reconoce al CLI de Cursor.
+**3 min**
+
+**Di:** Cuando ya dominen un agente, pueden tener varios. Herdr muestra quién trabaja y quién los está esperando.
+
+**Detalle:** un worktree es otra carpeta del mismo repo con su propia rama. Así dos agentes no editan los mismos archivos.
+
+**Si preguntan:** la app y la versión de terminal son programas separados y no comparten agentes.
 -->
 
 ---
@@ -873,7 +1047,11 @@ La versión de terminal reconoce al CLI de Cursor.
 - Instalar muchas herramientas el primer día
 
 <!--
-Si el agente falla dos veces en lo mismo: parar, abrir una conversación nueva y explicar mejor el problema.
+**3 min**
+
+**Di:** Todos pasamos por estos cuatro. El más caro es aceptar código sin leerlo.
+
+**Consejo:** si el agente falla dos veces en lo mismo, abran una conversación nueva y expliquen mejor el problema.
 -->
 
 ---
@@ -890,8 +1068,13 @@ Si el agente falla dos veces en lo mismo: parar, abrir una conversación nueva y
 Mide dos cosas: **tiempo por cambio** y **bugs**.
 
 <!--
-Anotar cómo están hoy esas dos medidas, para poder comparar.
-Conviene nombrar a una persona responsable de las reglas compartidas.
+**4 min**
+
+**Di:** No cambien todo el lunes. Un proyecto, un paso por semana.
+
+**Antes de empezar:** anoten cuánto tardan hoy en un cambio y cuántos bugs salen, para poder comparar.
+
+**Acuerden aquí mismo:** cuál será el proyecto piloto y quién cuidará las reglas compartidas.
 -->
 
 ---
@@ -903,5 +1086,9 @@ layout: cover
 ¿Preguntas?
 
 <!--
-Recordar el orden: plan, work, verify.
+**3 min**
+
+**Di:** Recuerden el orden: plan, work, verify. Lo demás son herramientas para seguirlo.
+
+**Si nadie pregunta:** ¿qué es lo primero que probarían esta semana?
 -->

@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "slidev --open",
     "build": "slidev build",
-    "export": "slidev export --output capacitacion-ia-cursor.pdf"
+    "export": "slidev export --output capacitacion-ia-cursor.pdf",
+    "export-notes": "slidev export-notes --output notas-presentador.pdf"
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^6.0.0",
