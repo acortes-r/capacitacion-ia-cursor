@@ -1,5 +1,6 @@
 node_modules
 dist
 *.pdf
+!notas-presentador.pdf
 .DS_Store
 .slidev
