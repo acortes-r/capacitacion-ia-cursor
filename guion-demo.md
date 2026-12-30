@@ -1,39 +1,95 @@
 # Guion de la demo: catálogo de usuarios
 
-Partimos de una app de Rails que ya existe y le agregamos una pantalla para ver y crear usuarios, usando Cursor y OpenSpec.
+Partimos de una app de Rails que ya existe y le agregamos una pantalla para ver y crear usuarios, usando el CLI de Cursor y OpenSpec.
 
 **La historia:** Cafetería Tres Nubes es una empresa ficticia. Su panel interno ya tiene login, pero hoy los usuarios se agregan desde un archivo. La oficina necesita hacerlo desde una pantalla.
 
 ## Antes de la demo
 
-### 1. Instala las herramientas (Mac)
+Los comandos son para **Ubuntu** (probados en 24.04).
+
+### 1. Paquetes del sistema
 
 ```bash
-brew install git gh mise node
+sudo apt update
+sudo apt install -y git curl wget ca-certificates tzdata build-essential libssl-dev libyaml-dev zlib1g-dev libffi-dev libreadline-dev
+```
+
+### 2. GitHub CLI
+
+```bash
+sudo mkdir -p -m 755 /etc/apt/keyrings
+wget -nv -O /tmp/gh.gpg https://cli.github.com/packages/githubcli-archive-keyring.gpg
+sudo install -m 644 /tmp/gh.gpg /etc/apt/keyrings/githubcli-archive-keyring.gpg
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null
+sudo apt update
+sudo apt install -y gh
+```
+
+### 3. Ruby y Node
+
+Usamos mise, que instala versiones de lenguajes sin tocar las del sistema.
+
+```bash
+curl -fsSL https://mise.run/bash | sh
+source ~/.bashrc
+mise use -g node@22
 mise install ruby@3.3.14
-npm install -g @fission-ai/openspec@1.10.0
-gh auth login
 ```
 
-Cursor se descarga desde https://cursor.com.
-
-> **Usa OpenSpec 1.10.0, no la última versión.** Desde la 2.x cambian los nombres de los comandos, y las skills se instalan para toda la computadora en lugar de quedar en el proyecto.
-
-### 2. Comprueba que todo responde
+### 4. OpenSpec
 
 ```bash
-gh auth status
-mise exec ruby@3.3.14 -- ruby -v   # ruby 3.3.14
-node -v                            # 22.20 o mayor
-openspec --version                 # 1.10.0
+npm install -g @fission-ai/openspec@1.10.0
 ```
 
-### 3. Prepara una copia para la demo
+> **Usa la 1.10.0, no la última versión.** Desde la 2.x cambian los nombres de los comandos, y las skills se instalan para toda la computadora en lugar de quedar en el proyecto.
+
+### 5. CLI de Cursor
+
+```bash
+curl -fsS https://cursor.com/install | bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+```
+
+El comando para abrirlo es `agent`.
+
+> Cursor ahora se anuncia como **Grok Build**, y su sitio también ofrece otro CLI llamado `grok`. Este guion usa `agent`.
+
+### 6. Inicia sesión
+
+Los dos comandos abren el navegador:
+
+```bash
+gh auth login
+agent login
+```
+
+Si es una computadora nueva, dile a Git quién eres:
+
+```bash
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu-correo@example.com"
+```
+
+### 7. Comprueba que todo responde
+
+```bash
+gh --version
+node -v                            # 22.20 o mayor
+mise exec ruby@3.3.14 -- ruby -v   # ruby 3.3.14
+openspec --version                 # 1.10.0
+agent --version
+agent status                       # debe mostrar tu cuenta
+```
+
+### 8. Prepara una copia para la demo
 
 Así el proyecto original queda limpio y puedes ensayar las veces que quieras.
 
 ```bash
-cd ~/Projects/Personal
+cd ~
 gh repo clone acortes-r/demo-rails-openspec demo-en-vivo
 cd demo-en-vivo
 mise exec ruby@3.3.14 -- bin/setup --skip-server
@@ -42,13 +98,15 @@ mise exec ruby@3.3.14 -- bin/rails test
 
 Los 7 tests deben pasar.
 
-### 4. Deja abierto
+### 9. Deja abiertas tres terminales en `~/demo-en-vivo`
 
-- Cursor, en la carpeta `demo-en-vivo`
-- Una terminal con la app corriendo: `mise exec ruby@3.3.14 -- bin/dev`
-- El navegador en http://localhost:3000
+| Terminal | Para qué | Comando |
+|---|---|---|
+| 1 | La app | `mise exec ruby@3.3.14 -- bin/dev` |
+| 2 | El agente | `agent` (se abre en el paso 2) |
+| 3 | Git, tests y ver archivos | |
 
-Usuario de prueba: `ana@example.com` / `password123`
+Abre también http://localhost:3000 en el navegador. Usuario de prueba: `ana@example.com` / `password123`
 
 ---
 
@@ -62,57 +120,78 @@ En el navegador, inicia sesión.
 
 ### Paso 2. Pide al agente que la explique
 
-En Cursor, modo **Ask**:
+En la terminal 2, abre el agente en modo Ask:
+
+```bash
+agent --mode ask
+```
+
+Si pregunta si confías en la carpeta, acepta. Después pega:
 
 ```text
 Explícame este proyecto en pocas líneas: para qué sirve, cómo se corre, cómo se prueba y qué le falta. Cita los archivos que usaste.
 ```
 
+Al terminar, sal con `Ctrl+C` dos veces.
+
 **Explica:** en modo Ask no cambia nada. Antes de tocar un proyecto, primero lo entendemos.
 
 ### Paso 3. Inicializa OpenSpec
 
-En la terminal:
+En la terminal 3:
 
 ```bash
 git switch -c catalogo-usuarios
 openspec init --tools cursor --language Spanish
+ls -A . openspec .cursor
 ```
-
-Muestra las carpetas nuevas, `openspec/` y `.cursor/`. Después recarga Cursor para que aparezcan los comandos: `Cmd+Shift+P` → **Developer: Reload Window**.
 
 **Explica:** en `openspec/` quedarán los planes y las specs. En `.cursor/` están los comandos que vamos a usar.
 
-### Paso 4. Crea el AGENTS.md
+### Paso 4. Crea el AGENTS.md con un prompt
 
-Crea el archivo `AGENTS.md` en la raíz y pega:
+En la terminal 2, abre el agente. Así también carga los comandos nuevos:
 
-```md
-# Tres Nubes: administración de usuarios
-
-Panel interno en Rails 8 con SQLite y Bootstrap. El contexto del negocio está en `README.md`.
-
-## Comandos
-
-Usa siempre Ruby 3.3.14 con este prefijo:
-
-- Tests: `mise exec ruby@3.3.14 -- bin/rails test`
-- Linter: `mise exec ruby@3.3.14 -- bin/rubocop`
-
-## Convenciones
-
-- Código y tests en inglés; textos de la pantalla en español
-- Specs y propuestas de OpenSpec en español
-- Usa Bootstrap, que ya está en el proyecto
-- No agregues gemas sin preguntar
-- Usa solo datos inventados
+```bash
+agent
 ```
 
-**Explica:** es el manual de bienvenida del agente. Es corto y dice cosas concretas.
+Pega:
 
-### Paso 5. Crea una regla
+```text
+Crea un archivo AGENTS.md en la raíz del proyecto. Primero revisa el README y el código para que todo lo que escribas sea cierto.
 
-Crea `.cursor/rules/tests.mdc` y pega:
+Debe incluir:
+- Qué es el proyecto, en una o dos líneas
+- Los comandos para correr los tests y el linter, siempre con el prefijo "mise exec ruby@3.3.14 --"
+- Las convenciones: código y tests en inglés, textos de la pantalla en español, specs de OpenSpec en español, usar Bootstrap, no agregar gemas sin preguntar y usar solo datos inventados
+
+Máximo 30 líneas. No cambies ningún otro archivo.
+```
+
+En la terminal 3, revisa el resultado:
+
+```bash
+cat AGENTS.md
+```
+
+**Explica:** es el manual de bienvenida del agente. Lo escribió él, pero nosotros lo revisamos: si algo está mal aquí, lo repetirá en cada tarea.
+
+### Paso 5. Crea una regla con un prompt
+
+En la misma conversación:
+
+```text
+Crea una regla de Cursor en .cursor/rules/tests.mdc que aplique siempre (alwaysApply: true), con una descripción corta y estos tres puntos:
+
+- Escribe primero el test y comprueba que falla
+- Después escribe el código mínimo para que pase
+- No cambies un test existente para que pase
+
+No agregues nada más ni cambies otros archivos.
+```
+
+Si pide permiso para escribir el archivo, acéptalo. Debe quedar parecido a esto:
 
 ```md
 ---
@@ -125,9 +204,11 @@ alwaysApply: true
 - No cambies un test existente para que pase
 ```
 
-Guarda el avance:
+En la terminal 3, revisa y guarda el avance:
 
 ```bash
+cat .cursor/rules/tests.mdc
+git status
 git add .
 git commit -m "Set up OpenSpec, AGENTS.md and testing rule"
 ```
@@ -136,7 +217,13 @@ git commit -m "Set up OpenSpec, AGENTS.md and testing rule"
 
 ### Paso 6. Pide el plan
 
-En Cursor, abre una conversación nueva en modo **Agent**:
+En la terminal 2, sal del agente con `Ctrl+C` dos veces y ábrelo otra vez. Así empieza una conversación nueva, con el `AGENTS.md` y la regla ya cargados:
+
+```bash
+agent
+```
+
+Pega:
 
 ```text
 /opsx-propose Catálogo de usuarios: una pantalla con la lista de usuarios (nombre y correo) y un formulario para crear uno nuevo con nombre, correo y contraseña.
@@ -155,7 +242,14 @@ No incluyas editar, borrar ni roles.
 
 ### Paso 7. Revisa el plan con el grupo
 
-Abre `openspec/changes/` y muestra:
+En la terminal 3:
+
+```bash
+openspec list
+find openspec/changes -name "*.md"
+```
+
+Abre cada archivo con tu editor, o con `less`, y revisa:
 
 | Archivo | Qué revisar |
 |---|---|
@@ -174,17 +268,21 @@ En las tareas, pon cada test antes de su código.
 
 ### Paso 8. Aplica el plan
 
+En la terminal 2:
+
 ```text
 /opsx-apply
 ```
 
 Revisa los comandos que el agente quiera correr antes de aprobarlos.
 
+En la terminal 3 puedes ver el avance con `openspec list`.
+
 **Explica:** avanza tarea por tarea y las va marcando en `tasks.md`. Primero escribe el test y después el código.
 
 ### Paso 9. Verifica
 
-En la terminal:
+En la terminal 3:
 
 ```bash
 mise exec ruby@3.3.14 -- bin/rails test
@@ -204,18 +302,21 @@ En el navegador, entra al catálogo y prueba:
 
 ### Paso 10. Archiva y guarda
 
+En la terminal 2:
+
 ```text
 /opsx-archive
 ```
 
-Si pregunta si quieres sincronizar las specs, responde que sí. Después, en la terminal:
+Si pregunta si quieres sincronizar las specs, responde que sí. Después, en la terminal 3:
 
 ```bash
 git add .
 git commit -m "Add user catalog"
+find openspec/specs -name "*.md"
 ```
 
-Muestra `openspec/specs/`.
+Abre la spec que aparece en la lista.
 
 **Explica:** el cambio ya es parte de la documentación del sistema. La próxima persona, o el próximo agente, sabrá cómo funciona.
 
@@ -229,11 +330,12 @@ Muestra `openspec/specs/`.
 
 | Problema | Qué hacer |
 |---|---|
-| No aparecen los comandos `/opsx-` | Recarga Cursor y revisa que exista `.cursor/commands/` |
+| `agent: command not found` | Corre `source ~/.bashrc` o abre otra terminal |
+| No aparecen los comandos `/opsx-` | Sal de `agent` y ábrelo otra vez en la carpeta del proyecto. Revisa que exista `.cursor/commands/` |
 | Error de versión de Ruby | Usa el prefijo `mise exec ruby@3.3.14 --` |
 | El puerto 3000 está ocupado | `mise exec ruby@3.3.14 -- bin/dev -p 3001` |
 | La app pide correr migraciones | `mise exec ruby@3.3.14 -- bin/rails db:migrate` |
-| El agente se sale del plan | Detenlo y escribe: "Sigue solo las tareas de tasks.md" |
+| El agente se sale del plan | Detenlo con `Ctrl+C` una vez y escribe: "Sigue solo las tareas de tasks.md" |
 | El agente tarda mucho | Usa la copia de tu ensayo, ya terminada |
 
 **Consejo:** ensaya la demo completa en otra carpeta y consérvala. Si algo falla en vivo, abres esa copia y sigues explicando desde ahí.
